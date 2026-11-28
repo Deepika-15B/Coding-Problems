@@ -1,18 +1,20 @@
 class Solution {
     public int climbStairs(int n) {
-        if(n<=3)
-            return n;
-        int n1 = 3;
-        int n2 = 2;
-        int current = 0;
-        int i=3;
-        while (i<n)
+        if(n<3) return n;
+
+        int a = 1;
+        int b = 2;
+        int c = 0;
+        for(int i=3;i<=n;i++)
         {
-            current = n1 +n2;
-            n2 = n1;
-            n1 = current;
-            i++;
+            c = a+b;
+            a = b;
+            b = c;
         }
-        return current;
-           }
+        return c;
+    }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
