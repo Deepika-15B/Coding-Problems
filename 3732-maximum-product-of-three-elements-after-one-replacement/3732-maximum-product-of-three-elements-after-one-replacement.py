@@ -6,8 +6,7 @@ class Solution(object):
         nums.remove(fm)
         sm = max(nums,key = abs)
         nums.remove(sm)
-        tm = max(nums,key = abs)
-        nums.remove(tm) 
+         
         pr = fm * sm
         if(pr>0):
             res = pr*100000
