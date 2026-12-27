@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2325-decode-the-message](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2325-decode-the-message) |
 | [2418-sort-the-people](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2418-sort-the-people) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/3483-unique-3-digit-even-numbers) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2325-decode-the-message](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2325-decode-the-message) |
 | [2418-sort-the-people](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2418-sort-the-people) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2942-find-words-containing-character](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2942-find-words-containing-character) |
