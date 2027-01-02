@@ -465,4 +465,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Deepika-15B/LeetCode-Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
